@@ -16,7 +16,17 @@ Python 3, Claude Code with the Chrome extension, and an email address just for s
 
 Full guide (landing + step by step + table with filters): **https://inematds.github.io/lance-sua-startup/guia/en/**
 
+## How much it costs
+
+The guide and the kit are free. For the agent to fill in the forms, you need a paid Claude plan: check the price on the official site. The kit doesn't use an API key. Some launch sites charge, but the default is a zero budget and nothing gets paid without your yes.
+
+- **🧠 AI:** Claude Code runs the interview, fills in the brand sheet, submits the sign-ups through Chrome and writes drafts. This uses up your plan's limit.
+- **⚙️ Software, no AI:** lancar.py lists the sites, checks the brand sheet, builds the plan, keeps track of progress and verifies the listings. It runs on Python 3, without using any AI.
+- **🔌 External service:** No paid APIs in the code. The launch sites are external: some are free, some are free with a paid option and some are paid only.
+
 ## What's in the kit
+
+This kit helps you promote your app, website or SaaS on launch sites and directories, with a plan in the right order and your AI filling in the forms with your approval.
 
 | File | What it does |
 |---|---|

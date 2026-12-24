@@ -115,7 +115,7 @@
   @media(max-width:820px){.grupos{grid-template-columns:1fr 1fr}}
   @media(max-width:540px){.grupos{grid-template-columns:1fr}}
   .grupos .card b{font-family:Sora;font-size:1.6rem;color:var(--amb);display:block}
-</style>
+/* lista do kit (D41) */.duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}@media(max-width:820px){.duas{grid-template-columns:1fr}}.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista{list-style:none;margin:0;padding:0}.lista li{padding:12px 0;border-top:1px solid var(--line)}.lista li:first-child{border-top:none}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style>
 </head>
 <body>
 
@@ -155,7 +155,7 @@
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
-  <span class="chip">En resumen</span>
+  <span class="kicker chip">Para qué sirve este kit</span>
   <p>Lance sua Startup es un kit gratuito para quien creó una app, un sitio web o un SaaS y quiere que aparezca en internet. Reúne 59 sitios de lanzamiento y directorios (como Product Hunt, G2 y directorios de IA), que traen visitas y enlaces de vuelta a tu sitio, los llamados <em>backlinks</em>, que ayudan en Google. Un script arma el plan en el orden correcto y guarda el avance, y un prompt listo hace que tu agente de IA llene los formularios por ti. Para usarlo: Python 3, Claude Code con la extensión de Chrome y un correo solo para los registros.</p>
 </div></section>
 
@@ -214,6 +214,56 @@
   <p style="margin-top:14px"><a href="https://www.youtube.com/watch?v=Zk3NfXRPrgM" target="_blank" rel="noopener">Ver en YouTube →</a></p>
 </div><div class="wrap"><!-- VIDEOS:INICIO (gerado por guia-videos; não editar à mão) -->
 <!-- VIDEOS:FIM --></div></section>
+
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">Cuánto cuesta</span>
+<h2>Qué es gratis y qué gasta IA</h2>
+<p class="sub">La guía y el kit son gratuitos. Para que el agente llene los formularios, necesitas un plan pago de Claude: revisa el precio en el sitio oficial. El kit no usa clave de API. Algunos sitios de lanzamiento cobran, pero lo predeterminado es presupuesto cero y nada se paga sin tu sí.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 IA</h3><p>Claude Code hace la entrevista, llena la ficha, envía los registros por Chrome y escribe borradores. Eso consume el límite de tu plan.</p></div>
+<div class="cu-c"><h3>⚙️ Programa, sin IA</h3><p>El lancar.py lista los sitios, revisa la ficha, arma el plan, guarda el avance y verifica los listados. Funciona en Python 3, sin gastar IA.</p></div>
+<div class="cu-c"><h3>🔌 Servicio externo</h3><p>Ninguna API paga en el código. Los sitios de lanzamiento son externos: hay gratis, gratis con opción paga y solo pagos.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Etapa</th><th>Quién lo hace</th><th>Qué gasta</th><th>Dónde se cambia el modelo</th></tr>
+<tr><td data-l="Etapa">Ver los sitios y filtrar los gratis</td><td data-l="Quién lo hace">⚙️ lancar.py lista</td><td data-l="Qué gasta">nada</td><td data-l="Dónde se cambia el modelo">no usa modelo</td></tr>
+<tr><td data-l="Etapa">Hacer la entrevista y llenar la ficha de la marca</td><td data-l="Quién lo hace">🧠 Claude Code, con tus respuestas</td><td data-l="Qué gasta">límite de tu plan</td><td data-l="Dónde se cambia el modelo">el modelo de la sesión abierta</td></tr>
+<tr><td data-l="Etapa">Revisar la ficha y armar el plan en 4 grupos</td><td data-l="Quién lo hace">⚙️ lancar.py checa y plano</td><td data-l="Qué gasta">nada</td><td data-l="Dónde se cambia el modelo">no usa modelo</td></tr>
+<tr><td data-l="Etapa">Enviar el registro a los sitios gratis por Chrome</td><td data-l="Quién lo hace">🧠 Claude Code</td><td data-l="Qué gasta">límite de tu plan</td><td data-l="Dónde se cambia el modelo">el modelo de la sesión abierta</td></tr>
+<tr><td data-l="Etapa">Decidir, uno por uno, los sitios pagos o que piden insignia</td><td data-l="Quién lo hace">🙋 tú</td><td data-l="Qué gasta">solo si aceptas un sitio pago</td><td data-l="Dónde se cambia el modelo">no usa modelo</td></tr>
+<tr><td data-l="Etapa">Escribir los borradores de los sitios que dependen de ti</td><td data-l="Quién lo hace">🧠 Claude Code, y tú publicas</td><td data-l="Qué gasta">límite de tu plan</td><td data-l="Dónde se cambia el modelo">el modelo de la sesión abierta</td></tr>
+<tr><td data-l="Etapa">Verificar qué listados están en línea</td><td data-l="Quién lo hace">⚙️ lancar.py confere</td><td data-l="Qué gasta">nada</td><td data-l="Dónde se cambia el modelo">no usa modelo</td></tr>
+</table></div>
+<p class="cu-n">El tope para sitios pagos está en <code>orcamento_usd</code>, en la ficha marca/marca.json. Los costos anotados de cada sitio están en sites/sites.json y pueden cambiar: revísalos al momento del envío.</p>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<span class="kicker chip">Qué incluye el kit</span>
+<h2>Todo lo que recibes, en una lista</h2>
+<p class="sub">Este kit te ayuda a difundir tu app, sitio web o SaaS en sitios de lanzamiento y directorios, con un plan en orden y tu IA llenando los formularios con tu aprobación. Para eso, recibes todo lo que está en la lista de abajo. El kit es gratuito y viene en una sola carpeta; el script requiere Python 3, y el envío con la IA requiere Claude Code (plan de pago de Claude) con la extensión de Chrome.</p>
+<div class="duas">
+<div class="bloco">
+<h3>Las piezas principales</h3>
+<ul class="lista sim">
+<li><div><strong>Lista de 59 sitios</strong><span>reúne enlace de envío, fuerza estimada, costo y consejos, e indica si el sitio pide insignia (su emblema en tu página) o una acción tuya.</span></div></li>
+<li><div><strong>Script de plan y avance</strong><span>filtra los sitios, separa todo en 4 grupos por costo, insignia y quién lo hace, y guarda el estado de cada envío.</span></div></li>
+<li><div><strong>Revisión de la ficha</strong><span>señala campos vacíos, textos demasiado largos, logos que no existen y cifras sin fuente antes de armar el plan.</span></div></li>
+<li><div><strong>Revisión de los listados</strong><span>abre los enlaces de listado que anotaste y busca la dirección de tu sitio en cada página.</span></div></li>
+<li><div><strong>Prompt de lanzamiento</strong><span>guía a la IA para entrevistarte, llenar la ficha y enviar sitio por sitio, con dos pausas para tu aprobación.</span></div></li>
+<li><div><strong>Plantilla de la ficha de la marca</strong><span>organiza textos, logo, capturas de pantalla, cifras con fuente, presupuesto y si aceptas insignia.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>Lo que viene incluido</h3>
+<ul class="lista sim">
+<li><div><strong>Ejemplo completo</strong><span>trae la ficha de un proyecto real, con logo y captura de pantalla, para que pruebes el plan antes de hacer la tuya.</span></div></li>
+<li><div><strong>Lista en hoja de cálculo</strong><span>muestra los mismos 59 sitios en un archivo que se abre en Excel o en Hojas de cálculo de Google.</span></div></li>
+<li><div><strong>Prompt en inglés y español</strong><span>trae el mismo guion de la IA para quien trabaja en inglés; también está la versión en español.</span></div></li>
+<li><div><strong>Actualizador de la lista</strong><span>junta los archivos de la investigación, bloquea sitios repetidos o campos inválidos y rehace la lista, la hoja de cálculo y la tabla de la guía.</span></div></li>
+</ul>
+</div>
+</div>
+</div></section>
 
 <section id="pre"><div class="wrap">
   <span class="chip">Antes de empezar</span>

@@ -41,6 +41,34 @@ Com orçamento 0 e sem selo (a ficha de exemplo), o plano hoje fica: **A = 22 ·
 | **C** | lançamento com dia marcado, comunidade, verificação (Product Hunt, Hacker News…) | você |
 | **D** | só pago e orçamento 0, ou pede selo e você disse não | ninguém |
 
+## Quanto custa
+
+O guia e o kit são gratuitos. Para o agente preencher os formulários, você precisa de um plano pago do Claude: confira o preço no site oficial. O kit não usa chave de API. Alguns sites de lançamento cobram, mas o padrão é orçamento zero e nada é pago sem o seu sim.
+
+- **🧠 IA:** O Claude Code faz a entrevista, preenche a ficha, envia os cadastros pelo Chrome e escreve rascunhos. Isso gasta o limite do seu plano.
+- **⚙️ Programa, sem IA:** O lancar.py lista os sites, checa a ficha, monta o plano, guarda o andamento e confere as listagens. Roda em Python 3, sem gastar IA.
+- **🔌 Serviço externo:** Nenhuma API paga no código. Os sites de lançamento são externos: há grátis, grátis com opção paga e só pagos.
+
+## O que vem no kit
+
+Este kit serve para divulgar seu app, site ou SaaS em sites de lançamento e diretórios, com um plano em ordem e a sua IA preenchendo os formulários com a sua aprovação. Para isso, você recebe:
+
+**As peças principais**
+
+- **[Lista de 59 sites](sites/sites.json)**: reúne link de envio, força estimada, custo e dicas, e diz se o site pede selo (o emblema dele na sua página) ou a sua ação.
+- **[Programa de plano e andamento](lancar.py)**: filtra os sites, separa tudo em 4 grupos por custo, selo e quem faz, e guarda a situação de cada envio.
+- **[Conferência da ficha](lancar.py)**: aponta campo vazio, texto longo demais, logo que não existe e número sem fonte antes de montar o plano.
+- **[Conferência das listagens](lancar.py)**: abre os links de listagem que você anotou e procura o endereço do seu site em cada página.
+- **[Prompt de lançamento](agente/PROMPT-LANCAMENTO.md)**: orienta a IA a entrevistar você, preencher a ficha e enviar site por site, com duas paradas para a sua aprovação.
+- **[Modelo da ficha da marca](marca/marca.modelo.json)**: organiza textos, logo, capturas de tela, números com fonte, orçamento e se você aceita selo.
+
+**O que vem junto**
+
+- **[Exemplo preenchido](exemplo/marca.json)**: traz a ficha de um projeto real, com logo e captura de tela, para você testar o plano antes de fazer a sua.
+- **[Lista em planilha](sites/sites.csv)**: mostra os mesmos 59 sites num arquivo que abre no Excel ou no Google Planilhas.
+- **[Prompt em inglês e espanhol](agente/PROMPT-LANCAMENTO.en.md)**: traz o mesmo roteiro da IA para quem trabalha em inglês; há também a versão em espanhol.
+- **[Atualizador da lista](scripts/junta_sites.py)**: junta os arquivos da pesquisa, barra site repetido ou campo inválido e refaz a lista, a planilha e a tabela do guia.
+
 ## O processo, do início ao fim
 
 | # | Passo | Comando | Quem |
